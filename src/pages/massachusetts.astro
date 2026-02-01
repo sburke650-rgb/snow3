@@ -1,0 +1,19 @@
+---
+import CompanyList from '../components/CompanyList.astro';
+
+const cities = {
+  "Boston": ["SnowBeGone", "FrostFree Services"],
+  "Worcester": ["SnowBusters"]
+};
+---
+
+<html>
+  <head>
+    <title>Massachusetts Snow Removal</title>
+  </head>
+  <body>
+    <h1>Massachusetts</h1>
+    <a href="/">← Back to Home</a>
+    <CompanyList {cities} />
+  </body>
+</html>
